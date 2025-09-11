@@ -48,8 +48,11 @@ Access the chatbot interface by navigating to http://127.0.0.1:8000 in your web 
 #File Structure
 
 *main.py*: Entry point for the FastAPI application.
+
 *chat_engine.py*: Handles the logic for generating AI responses.
+
 *crisis.py*: Contains functions to detect crisis situations.
+
 *doc_engine.py*: Manages document retrieval for resource suggestions.
 *logger.py*: Logs chat interactions to a CSV file.
 *models.py*: Defines data models for chat sessions.
