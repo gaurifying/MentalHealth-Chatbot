@@ -54,10 +54,15 @@ Access the chatbot interface by navigating to http://127.0.0.1:8000 in your web 
 *crisis.py*: Contains functions to detect crisis situations.
 
 *doc_engine.py*: Manages document retrieval for resource suggestions.
+
 *logger.py*: Logs chat interactions to a CSV file.
+
 *models.py*: Defines data models for chat sessions.
+
 *requirements.txt*: Lists all necessary Python packages.
+
 *chatbot-ui/*: Frontend interface for user interactions.
+
 *data/*: Stores any necessary data files.
 
 #Acknowledgments
